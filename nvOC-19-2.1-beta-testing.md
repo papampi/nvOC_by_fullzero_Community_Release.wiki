@@ -1,4 +1,3 @@
-# nvOC 19-2.1 beta testing 
 
 Test/run nvOC 19-2.1 beta in existence with current 19-2.0 stable.
 
