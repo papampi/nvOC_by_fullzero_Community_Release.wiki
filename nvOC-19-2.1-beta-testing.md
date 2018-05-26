@@ -19,7 +19,7 @@ Edit your new 1bash:
 ### Step 2:
 Create new gnome-terminal profile and start up command:
 
-menus: Edit > Preferences > Profiles > Clone the mining profile and edit the clone.
+gnome-terminal menus: Edit > Preferences > Profiles > Clone the mining profile and edit the clone.
 
 Rename the cloned mining profile to "mining-beta", "mining-testing" or whatever you like.
 
