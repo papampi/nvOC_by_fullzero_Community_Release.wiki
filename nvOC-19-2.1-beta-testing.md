@@ -52,7 +52,7 @@ To switch back to 19-2.0 stable just change the "Profile used when launching ...
 
 Update nvOC to latest commit:
 
-`cd /home/m1/NVOC`
+`cd /home/m1/NVOC/testing`
 
 `git pull origin 19-2.1`
 
