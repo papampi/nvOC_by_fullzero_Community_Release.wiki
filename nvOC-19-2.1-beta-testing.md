@@ -5,7 +5,9 @@ Beta testing and upgrading is only possible if you have access to local machine 
 
 ### Step 1:
 
-`git clone --single-branch --branch 19-2.1 --recursive https://github.com/papampi/nvOC_by_fullzero_Community_Release.git /home/m1/NVOC/testing`
+`git clone --depth 1 --branch 19-2.1  https://github.com/papampi/nvOC_by_fullzero_Community_Release.git /home/m1/NVOC/testing`
+
+`git submodule update --init --depth 1 --remote miners`
 
 `cd /home/m1/NVOC/testing/miners`
 
@@ -60,7 +62,7 @@ Update nvOC/miners to latest commit:
 
 `cd /home/m1/NVOC/testing/`
 
-`git submodule update miners`
+`git submodule update --remote miners`
 
 `bash nvOC_miner_update.sh`
 
