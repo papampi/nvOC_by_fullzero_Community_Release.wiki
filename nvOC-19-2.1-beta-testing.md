@@ -66,7 +66,7 @@ Update nvOC/miners to latest commit:
 
 `git submodule update --remote miners`
 
-`bash nvOC_miner_update.sh`
+`bash miners/nvOC_miner_update.sh`
 
 
 ### Always keep a copy of your 1bash (old, new, beta, ....) in a safe place.
