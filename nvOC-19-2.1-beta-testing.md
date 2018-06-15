@@ -49,7 +49,7 @@ But you can also do:
 gnome-terminal will be closed, open it again, it should start with the new profile.
 
 ### Switch back 
-To switch back to 19-2.0 stable just change the "Profile used when launching ..." in gnome-terminal profiles.
+To switch back to 19-2.0 stable just change the "Profile used when launching ..." in gnome-terminal profiles. If you are in a remote situation and you don't like TeamViewer you may find this script helpful https://pastebin.com/sxegp8C4
 
  
 ### Updates:
