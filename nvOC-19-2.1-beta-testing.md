@@ -54,8 +54,11 @@ To switch back to 19-2.0 stable just change the "Profile used when launching ...
  
 ### Updates:
 
-Update nvOC to latest commit:
+Updating your nvOC to the latest updated version is now really, really easy. You don't need anymore to wait for update scripts to be released, the update is faster and your miner will be stopped for a very small amount of time just if really needed.
+- If you only customized `1bash` and the first `git pull` command below raises no conflicts you can simply follow next few steps.
+- If in the updated version there are structural changes to `1bash`, or any other script file you may have patched/customized, it's likely that the `git pull` will raise conflicts. In such a case you have to take a copy of your modified files, either remove them from the testing directory or `git stash` them, and repeat the `git pull` command.
 
+Basic and easy nvOC update steps:
 `cd /home/m1/NVOC/testing`
 
 `git pull origin 19-2.1`
@@ -64,12 +67,13 @@ Update nvOC/miners to latest commit:
 
 `cd /home/m1/NVOC/testing/`
 
-`git submodule update --remote miners`
+`git submodule update --depth 1 --remote miners`
 
 `cd miners`
 
 `bash nvOC_miner_update.sh`
+This last step above will also propose you to recompile miners of you know you need it. Only In such cases, the miner sources are directly pulled from their developer repository.
 
 
-### Always keep a copy of your 1bash (old, new, beta, ....) in a safe place.
-### Please post your issues and found bugs in bitcointalk forum or GitHub issues.
+### Always keep a copy of your 1bash (old, new, beta, ...) in a safe place.
+### Please post your issues and found bugs as GitHub issues.
