@@ -59,6 +59,7 @@ Updating your nvOC to the latest updated version is now really, really easy. You
 - If in the updated version there are structural changes to `1bash`, or any other script file you may have patched/customized, it's likely that the `git pull` will raise conflicts. In such a case you have to take a copy of your modified files, either remove them from the testing directory or `git stash` them, and repeat the `git pull` command.
 
 Basic and easy nvOC update steps:
+
 `cd /home/m1/NVOC/testing`
 
 `git pull origin 19-2.1`
