@@ -1,5 +1,5 @@
 This page shows how to setup/run any nvOC 2.1+ branch from a dedicated folder.
-Expert users may find this useful for setting up nvOC development/testing environments.
+Expert users may find this useful for setting up nvOC development/testing environments side-by-side with stable setups and switch between them quickly.
 If you are a standard nvOC user who just want to mine or an insider who wants to try beta/development preview branches, please, go back to the main README of this repo for much easier ways of getting nvOC up and mining.
 
 This page is not meant for noobs. Here we use `3.1-dev` branch and `/home/m1/NVOC/testing` as an example, of course you need to change it according to your purpose.
