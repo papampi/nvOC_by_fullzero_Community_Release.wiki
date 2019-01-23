@@ -1,9 +1,12 @@
 **This guide is outdated. Do not follow this guide if you are not using the old 2.0 stable image. If you need a full image get a new one from the latest release branch:**
 https://github.com/papampi/nvOC_by_fullzero_Community_Release/blob/release/README.md
 
+**If you are using this guide as a reference for side-by-side installs on newr branches here is an updated and general version:**
+https://github.com/papampi/nvOC_by_fullzero_Community_Release/wiki/nvOC-setup-from-a-git-clone
+
 -----------------------------------------------------------------------------------------------------------------
 
-Test/run nvOC 19-2.1 beta in existence with 19-2.0 stable.
+## Test/run nvOC 19-2.1 beta in existence with 19-2.0 stable.
 
 Beta testing and upgrading is only possible if you have access to local machine to edit gnome-terminal profile. 
 
