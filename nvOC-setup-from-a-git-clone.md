@@ -34,7 +34,7 @@ In 2nd tab from left, "Command" change custom command.
 
 from :
 
-`/home/m1/2unix`
+`/home/m1/NVOC/mining/2unix`
 
 to:
 
