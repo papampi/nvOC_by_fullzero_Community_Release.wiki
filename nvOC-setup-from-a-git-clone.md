@@ -12,7 +12,8 @@ This page is not meant for noobs. Here we use `beta_testing` branch and `/home/m
 
 `bash nvOC miners-upgrade`
 
-Create a copy of a fresh `1bash` from `1bash.template:
+Create a copy of a fresh `1bash` from `1bash.template`:
+
 `cp /home/m1/NVOC/testing/1bash.template /home/m1/NVOC/testing/1bash`
 
 Edit 1bash as usual with your preferred text editor.
