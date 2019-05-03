@@ -5,7 +5,7 @@ Version: always the latest, from configurable branch (default: [release](https:/
 
 | host | size   | download                                                                       |
 |------|--------|--------------------------------------------------------------------------------|
-| MEGA | 3,8 GB | [link](https://mega.nz/#!0AVzkSyY!mlBBFvD2sCTRYr8uNbsYu6oFRKp2wAhrR254lPOA_dg) |
+| MEGA | 2,85 GB | [link](https://mega.nz/#!0AVzkSyY!mlBBFvD2sCTRYr8uNbsYu6oFRKp2wAhrR254lPOA_dg) |
 
 Checksums:
 
