@@ -1,6 +1,6 @@
 ## Download pre-built OS images
 
-### nvOC_19-3.2, Ubuntu 16.04, Cuda 9.2, Nvidia 418, 2019-05-02 (for nvOC >= 3.2)
+### nvOC 19-3.2, Ubuntu 16.04, Cuda 9.2, Nvidia 418, 2019-05-02 (for nvOC >= 3.2)
 Version: always the latest, from configurable branch (default: [release](https://github.com/papampi/nvOC_by_fullzero_Community_Release/tree/release))
 
 | host | size   | download                                                                       |
