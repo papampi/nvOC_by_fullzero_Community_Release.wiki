@@ -1,5 +1,21 @@
 ## Download pre-built OS images
 
+### nvOC_19-3.2, Ubuntu 16.04, Cuda 9.2, Nvidia 418, 2019-05-02 (for nvOC >= 3.2)
+Version: always the latest, from configurable branch (default: [release](https://github.com/papampi/nvOC_by_fullzero_Community_Release/tree/release))
+
+| host | size   | download                                                                       |
+|------|--------|--------------------------------------------------------------------------------|
+| MEGA | 3,8 GB | [link](https://mega.nz/#!0AVzkSyY!mlBBFvD2sCTRYr8uNbsYu6oFRKp2wAhrR254lPOA_dg) |
+
+Checksums:
+
+| file                                                 | type   | value                                                            |
+|------------------------------------------------------|--------|------------------------------------------------------------------|
+| nvOC-3.2_Ubuntu-16.04_Cuda-9.2_Nvidia-418_2019-05-02.7z      | sha256 | 8379e98ddcfb5daf7d33fed66d6c33298c2198ee2c272ee59909e8faffc943de |
+| nvOC-3.2_Ubuntu-16.04_Cuda-9.2_Nvidia-418_2019-05-02.img    | sha256 | ef3146abb080bc158f814b46ea7fb065c6a997515a9bdd21d21a6edee21144ba |
+
+
+
 ### nvOC_19-3.x, Ubuntu 16.04, Dual-Cuda 8+9.2, Nvidia 410, 2018-10-27 (for nvOC >= 2.1)
 Version: always the latest, from configurable branch (default: [release](https://github.com/papampi/nvOC_by_fullzero_Community_Release/tree/release))
 
