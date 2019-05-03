@@ -11,8 +11,8 @@ Checksums:
 
 | file                                                 | type   | value                                                            |
 |----------------------------------------------------------------|--------|------------------------------------------------------------------|
-| nvOC-3.2_Ubuntu-16.04_Cuda-9.2_Nvidia-418_2019-05-02.7z      | sha256 | 8379e98ddcfb5daf7d33fed66d6c33298c2198ee2c272ee59909e8faffc943de |
-| nvOC-3.2_Ubuntu-16.04_Cuda-9.2_Nvidia-418_2019-05-02.img    | sha256 | ef3146abb080bc158f814b46ea7fb065c6a997515a9bdd21d21a6edee21144ba |
+| nvOC-3.2_Ubuntu-16.04_Cuda-9.2_Nvidia-418_2019-05-02.7z    | sha256 | 8379e98ddcfb5daf7d33fed66d6c33298c2198ee2c272ee59909e8faffc943de |
+| nvOC-3.2_Ubuntu-16.04_Cuda-9.2_Nvidia-418_2019-05-02.img  | sha256 | ef3146abb080bc158f814b46ea7fb065c6a997515a9bdd21d21a6edee21144ba |
 
 
 
