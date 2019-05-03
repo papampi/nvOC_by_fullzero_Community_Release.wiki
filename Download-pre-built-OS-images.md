@@ -7,6 +7,7 @@ Version: always the latest, from configurable branch (default: [release](https:/
 |------|--------|--------------------------------------------------------------------------------|
 | MEGA | 2,85 GB | [link](https://mega.nz/#!0AVzkSyY!mlBBFvD2sCTRYr8uNbsYu6oFRKp2wAhrR254lPOA_dg) |
 | GDrive | 2,85 GB | [link](https://drive.google.com/open?id=1H6ZHyJ1gzyjtHPaZh7u8dpw9vQvjccC-) |
+| OneDrive | 2,85 GB | [link](https://bit.ly/2Jaugqh) |
 
 
 Checksums:
