@@ -39,7 +39,7 @@ Checksums:
 ### nvOC_19-2.1 beta Ubuntu 18.04 Dual-Cuda Nvidia 396 2018-09-07 (for nvOC >= 2.1)
 Version: always the latest, from configurable branch (default: [release](https://github.com/papampi/nvOC_by_fullzero_Community_Release/tree/release))
 
-Note: Ubuntu 18.04 may have some conflicts with tempcontrol, read #219 for a possible solution
+Note: Ubuntu 18.04 may have some conflicts with tempcontrol, read [#219](https://github.com/papampi/nvOC_by_fullzero_Community_Release/issues/219#issuecomment-502238471) for a possible solution
 
 | host | size   | download                                                                       |
 |------|--------|--------------------------------------------------------------------------------|
